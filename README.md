@@ -4,11 +4,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=8B5CF6&vCenter=true&width=520&lines=Estudante+de+Dados+e+Desenvolvimento;Python+%7C+Pandas+%7C+Streamlit;Transformando+dados+em+respostas+%F0%9F%93%8A" alt="Typing SVG" />
 </p>
 
-Sou estudante de tecnologia apaixonada por **dados**, **automação** e por transformar informação bagunçada em algo **claro e útil**. Gosto de projetos que resolvem problemas reais: coletar, limpar, analisar e mostrar tudo de um jeito que qualquer pessoa entenda.
+Trabalho com dados usando principalmente **Python**: coleto, trato, analiso e monto dashboards para explorar os resultados.
 
-Recentemente concluí o **[VagaScope](https://github.com/larissa45Dias/VagaScope)** ✅, um raio-X do mercado de dados no Brasil, e já estou começando um novo projeto. 🚧
-
-> *"Dados contam histórias. Meu trabalho é fazer elas serem ouvidas."*
+Meu último projeto foi o **[VagaScope](https://github.com/larissa45Dias/VagaScope)**, que analisa as vagas da área de dados no Brasil. Agora estou começando um novo.
 
 ---
 
@@ -20,7 +18,7 @@ Recentemente concluí o **[VagaScope](https://github.com/larissa45Dias/VagaScope
 
 ### 📊 Dados & Análise
 - **Bibliotecas:** ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-- **Dashboards:** ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+- **Dashboards:** ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat&logo=metabase&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat&logo=looker&logoColor=white) ![Superset](https://img.shields.io/badge/Superset-20A6C9?style=flat&logo=apachesuperset&logoColor=white)
 
 ### ☁️ Cloud, Automação & Ferramentas
 - **Cloud:** ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
@@ -51,8 +49,7 @@ Raio-X do mercado de dados no Brasil:
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=larissa45Dias&show_icons=true&theme=tokyonight&hide_border=true&title_color=8B5CF6&icon_color=8B5CF6" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissa45Dias&layout=compact&theme=tokyonight&hide_border=true&title_color=8B5CF6" />
+  <img src="https://streak-stats.demolab.com?user=larissa45Dias&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" alt="GitHub Streak" />
 </p>
 
 ---
