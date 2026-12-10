@@ -1,4 +1,4 @@
-<h1>💜 Oi, eu sou a Larissa Dias!</h1>
+<h1>💜 Oieh, eu sou a Larissa Dias!</h1>
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=8B5CF6&vCenter=true&width=520&lines=Estudante+de+Dados+e+Desenvolvimento;Python+%7C+Pandas+%7C+Streamlit;Transformando+dados+em+respostas+%F0%9F%93%8A" alt="Typing SVG" />
